@@ -1,2 +1,13 @@
 packages:
     -   'packages/*'
+allowBuilds:
+    # prebuilt binaries ship as optional deps; the script only compiles from source as a fallback
+    '@parcel/watcher': false
+    # postinstall links the platform binary into place
+    lightningcss-cli: true
+overrides:
+    glob: ^15.0.0
+    stylelint-order: ^9.0.0
+    sugarss: ^5.0.2
+minimumReleaseAgeExclude:
+    - concurrently@10.1.0
